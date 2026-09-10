@@ -35,11 +35,23 @@ To use the FreeMedium extension:
 
 3. Enjoy reading the full content of the article without any restrictions!
 
+## Related
+
+If you prefer to read Medium articles directly on Medium without being redirected to another site, [MPR (Medium Paywall Remover)](https://appcrafts.online/products/medium-paywall-remover/) provides a native reading experience with:
+
+- Native article decryption without redirecting to another website
+- Dark mode
+- PDF export
+
+[Get MPR on the Chrome Web Store](https://chromewebstore.google.com/detail/medium-paywall-remover/efdhnemmfmccacnamalheicnaojipooa)
+
 ## Contributing
 
 Contributions are welcome! If you have any ideas for improving the FreeMedium extension or encounter any issues, feel free to [open an issue](https://github.com/fferrin/free-medium/issues) or submit a pull request.
 
 It appears that Google only approves extensions that request minimal permissions. Since this extension is designed for reading Medium posts, I initially restricted its usage to *.medium.com pages. However, Google rejected the extension from the Chrome Web Store because they don't allow extension to bypass paywalls. Because of that, I released the code so you can see what the extension is doing and, because of that, I'm not restricted to add as many aliases as I want. **If you would like to add other Medium aliases**, please create an [issue](https://github.com/fferrin/free-medium/issues) with the alias(es) you want me to include.
+
+****
 
 ## License
 
